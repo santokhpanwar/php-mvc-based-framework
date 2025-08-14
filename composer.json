@@ -1,0 +1,17 @@
+{
+    "name": "santokhpanwar/php-mvc-based-framework",
+    "description": "The simple framework made for who passionate in php programming to create and maintain their application as much as easier to implement Model View Controller architecture",
+    "type": "project",
+    "authors": [
+        {
+            "name": "santokhpanwar"
+        }
+    ],
+    "minimum-stability": "dev",
+    "autoload" : {
+        "psr-4" : {
+            "app\\" : "./"
+        }
+    },
+    "require": {}
+}
